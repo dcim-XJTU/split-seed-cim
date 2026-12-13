@@ -12,7 +12,8 @@ Official open-source implementation of **Split-Seed CIM**, with synthesizable du
 > <sup>2</sup> School of Electronic Engineering (School of Integrated Circuits), Xi'an University of Posts and Telecommunications, Xi'an 710121, China<br>
 > <sup>3</sup> Department of Computing, The Hong Kong Polytechnic University, Hong Kong, China<br>
 > <sup>∗</sup> **Corresponding authors** — Junzhe Liang and Feng Liang<br>
-> **Target venue** — *IEEE Transactions on Circuits and Systems II: Express Briefs* (TCAS-II)
+> **Publication status** — Submitted to *IEEE Transactions on Circuits and Systems II: Express Briefs* (TCAS-II).<br>
+> **Code for the submitted manuscript** — [v1.0.0](https://github.com/dcim-XJTU/split-seed-cim/tree/v1.0.0)
 
 [Quick start](#quick-start) · [Results](#headline-results) · [Verification](#verification) · [Citation](#citation)
 
@@ -170,7 +171,7 @@ To cite the current manuscript, use the following BibTeX entry.
   title  = {{Split-Seed} Accumulation With Bias Folding for Signed Bit-Serial
             {SRAM} Compute-in-Memory},
   year   = {2026},
-  note   = {Manuscript},
+  note   = {Manuscript submitted for publication},
   url    = {https://github.com/dcim-XJTU/split-seed-cim}
 }
 ```
